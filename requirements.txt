@@ -1,0 +1,21 @@
+# Sovereign-Financial-Agent-PoC — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# AutoML & Machine Learning
+pycaret>=3.3.0
+scikit-learn>=1.4.0
+pandas>=2.0.0
+numpy>=1.26.0
+
+# Vector Memory Layer
+chromadb>=0.5.0
+
+# NLP & Sentiment Analysis
+transformers>=4.40.0
+torch>=2.2.0
+
+# HTTP Requests (for gateway modules)
+requests>=2.31.0
+
+# Utilities
+python-dotenv>=1.0.0
